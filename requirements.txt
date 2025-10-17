@@ -1,0 +1,15 @@
+streamlit>=1.37
+pandas>=2.0
+opencv-python>=4.8
+pillow>=10.0
+plotly>=5.18
+textblob>=0.17
+librosa>=0.10
+numpy>=1.24
+soundfile>=0.12
+audioread>=3.0
+gTTS>=2.5
+SpeechRecognition>=3.10
+pydub>=0.25
+pocketsphinx>=5.0
+rembg>=2.0
